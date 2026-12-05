@@ -236,3 +236,22 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .dugme { transition: none; }
 }
+
+/* Görsel logo (ana sayfa) ve üst çubuktaki küçük logo */
+.logo-resim { margin: 0; line-height: 0; }
+.logo-resim img { display: block; width: min(100%, 420px); height: auto; margin: 0 auto; }
+.ust .marka-kucuk img { display: block; width: auto; height: 40px; }
+
+/* Stüdyo intro videosu */
+.intro-kart { text-align: center; }
+.intro-kart video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: min(70vh, 560px);
+  aspect-ratio: 9 / 16;
+  margin: 6px auto 0;
+  border: var(--cizgi);
+  border-radius: 16px;
+  background: var(--krem);
+}
