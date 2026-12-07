@@ -186,10 +186,9 @@ a { color: inherit; }
 
 /* Sosyal medya logolu düğmeler */
 .sosyal-kart { text-align: center; }
-.sosyal { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
-.dugme.ikon { width: 72px; height: 72px; min-height: 0; padding: 0; }
-.dugme.ikon svg { width: 40px; height: 40px; display: block; }
-@media (max-width: 400px) { .sosyal { display: grid; grid-template-columns: repeat(2, 72px); justify-content: center; } }
+.sosyal { display: grid; grid-template-columns: repeat(4, minmax(0, 72px)); justify-content: center; gap: clamp(8px, 3vw, 18px); }
+.dugme.ikon { width: 100%; height: auto; aspect-ratio: 1; min-height: 0; padding: 0; }
+.dugme.ikon svg { width: 56%; height: auto; max-width: 40px; display: block; }
 
 /* Ekran görüntüleri */
 .ekranlar {
