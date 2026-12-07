@@ -262,3 +262,11 @@ a { color: inherit; }
   border-radius: 16px;
   background: var(--krem);
 }
+
+/* Gizlilik politikası */
+.politika h1 { font-weight: 900; font-size: 1.9rem; margin: 0 0 4px; line-height: 1.15; }
+.politika .tarih { font-size: .9rem; opacity: .75; }
+.politika h2 { font-size: 1.2rem; margin: 22px 0 8px; }
+.politika ul { margin: 0 0 12px; padding-left: 1.2em; }
+.politika li { margin-bottom: 6px; }
+.politika a { overflow-wrap: anywhere; }
