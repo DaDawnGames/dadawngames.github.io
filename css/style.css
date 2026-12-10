@@ -269,3 +269,69 @@ a { color: inherit; }
 .politika ul { margin: 0 0 12px; padding-left: 1.2em; }
 .politika li { margin-bottom: 6px; }
 .politika a { overflow-wrap: anywhere; }
+
+/* Kapalı test kartı (öne çıkan, sarı) */
+.test-kart {
+  background: var(--sari);
+  box-shadow: 0 8px 0 var(--murekkep);
+  padding: 22px 18px 18px;
+  scroll-margin-top: 16px;
+}
+.test-kart h2 { font-size: clamp(1.5rem, 6vw, 2rem); margin-top: 12px; }
+.rozet {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 14px;
+  font-size: .85rem;
+  background: #fff;
+  border: 2px solid var(--murekkep);
+  border-radius: 999px;
+}
+.rozet .nokta {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: #2fd47a;
+  box-shadow: 0 0 0 0 rgba(47, 212, 122, .6);
+  animation: nabiz 1.6s infinite;
+}
+@keyframes nabiz {
+  70% { box-shadow: 0 0 0 9px rgba(47, 212, 122, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(47, 212, 122, 0); }
+}
+.test-kart .uyari {
+  background: #fff;
+  border: 2px dashed var(--murekkep);
+  border-radius: 14px;
+  padding: 10px 14px;
+}
+.adimlar { list-style: none; padding: 0; margin: 16px 0 14px; display: grid; gap: 14px; }
+.adimlar li {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 12px;
+  align-items: start;
+  background: #fff;
+  border: var(--cizgi);
+  border-radius: 18px;
+  padding: 14px;
+}
+.adimlar .no {
+  display: flex; align-items: center; justify-content: center;
+  width: 48px; height: 48px;
+  font-weight: 900; font-size: 1.5rem;
+  background: var(--turuncu);
+  border: var(--cizgi);
+  border-radius: 50%;
+  box-shadow: 0 3px 0 var(--murekkep);
+}
+.adimlar h3 { margin: 4px 0 4px; font-weight: 900; font-size: 1.2rem; line-height: 1.2; }
+.adimlar p { margin: 0 0 12px; }
+.adimlar .dugme { min-height: 50px; font-size: 1.05rem; }
+.test-kart .not { margin: 0; font-size: .95rem; }
+@media (min-width: 620px) {
+  .adimlar .dugme { width: fit-content; min-width: 240px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rozet .nokta { animation: none; }
+}
