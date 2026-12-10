@@ -335,3 +335,11 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .rozet .nokta { animation: none; }
 }
+.adim-resim {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 0 12px;
+}
+.adimlar em { font-style: normal; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
